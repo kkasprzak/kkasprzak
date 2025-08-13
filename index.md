@@ -1,3 +1,8 @@
+---
+layout: home
+title: "AI zmienia zasady gry w IT. Jak się odnaleźć w nowej rzeczywistości?"
+---
+
 # AI zmienia zasady gry w IT. Jak się odnaleźć w nowej rzeczywistości?
 
 **Sztuczna inteligencja (AI) coraz mocniej wpływa na branżę programistyczną.** Najnowszy raport Anthropic, oparty na analizie 500 000 interakcji użytkowników z narzędziem Claude Code, pokazuje, że aż 79% tych interakcji miało charakter automatyzacji – czyli AI samodzielnie wykonywała zadania powierzone przez użytkowników, zamiast jedynie wspierać ich w pracy [[źródło]](https://www.anthropic.com/research/impact-software-development).
